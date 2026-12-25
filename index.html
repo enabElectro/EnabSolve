@@ -3,12 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Your Name | Portfolio</title>
-  <meta name="description" content="Portfolio of Your Name: developer, designer and builder." />
+  <title>Enab | Circuit & PCB Designer</title>
+  <meta name="description" content="Portfolio of Enab: circuit design, PCB design and fabrication." />
+
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
 
   <style>
     /* ============ THEME ============ */
@@ -25,6 +27,7 @@
       --radius: 18px;
     }
 
+
     [data-theme="light"] {
       --bg: #f6f7fb;
       --surface: #ffffff;
@@ -33,6 +36,7 @@
       --text: #111827;
       --muted: #5b6478;
     }
+
 
     /* ============ BASE ============ */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -49,8 +53,10 @@
     img { max-width: 100%; display: block; }
     button, input, textarea { font: inherit; }
 
+
     .container { width: min(1100px, 90%); margin: 0 auto; }
     section { padding: 110px 0; position: relative; }
+
 
     .eyebrow {
       display: block;
@@ -75,6 +81,7 @@
       background-clip: text;
       color: transparent;
     }
+
 
     /* ============ BUTTONS ============ */
     .btn {
@@ -102,6 +109,7 @@
     }
     .btn-ghost:hover { border-color: var(--accent); transform: translateY(-2px); }
 
+
     /* ============ PROGRESS BAR ============ */
     .progress {
       position: fixed;
@@ -112,6 +120,7 @@
       background: var(--grad);
       z-index: 200;
     }
+
 
     /* ============ NAV ============ */
     .nav {
@@ -175,6 +184,7 @@
     .icon-btn:hover { border-color: var(--accent); transform: rotate(12deg); }
     .menu-toggle { display: none; }
 
+
     /* ============ HERO ============ */
     #hero {
       min-height: 100vh;
@@ -204,6 +214,7 @@
     .blob-1 { width: 460px; height: 460px; background: var(--accent); top: -120px; left: -120px; }
     .blob-2 { width: 380px; height: 380px; background: var(--accent-2); bottom: -120px; right: -100px; animation-delay: -6s; }
     @keyframes drift { to { transform: translate(60px, 40px) scale(1.1); } }
+
 
     .hero-grid {
       display: grid;
@@ -259,6 +270,7 @@
     .lead { color: var(--muted); max-width: 520px; margin-bottom: 36px; }
     .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 40px; }
 
+
     .socials { display: flex; gap: 10px; flex-wrap: wrap; }
     .socials a {
       padding: 9px 16px;
@@ -270,6 +282,7 @@
       transition: all 0.2s;
     }
     .socials a:hover { color: var(--text); border-color: var(--accent); transform: translateY(-3px); }
+
 
     .avatar-wrap {
       position: relative;
@@ -299,6 +312,7 @@
     }
     @keyframes shine { 0% { transform: translateX(-100%); } 60%, 100% { transform: translateX(100%); } }
 
+
     .float-badge {
       position: absolute;
       background: var(--surface);
@@ -313,6 +327,7 @@
     .badge-1 { top: 8%; left: -40px; }
     .badge-2 { bottom: 10%; right: -30px; animation-delay: -3s; }
     @keyframes float { 50% { transform: translateY(-12px); } }
+
 
     /* ============ ABOUT ============ */
     .about-grid {
@@ -334,6 +349,7 @@
     .stat:hover { transform: translateY(-5px); border-color: var(--accent); }
     .stat h3 { font-size: 2.4rem; font-weight: 800; }
     .stat p { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+
 
     /* ============ SKILLS ============ */
     .skills-grid {
@@ -360,6 +376,7 @@
       font-weight: 500;
     }
 
+
     /* ============ PROJECTS ============ */
     .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 40px; }
     .filter-btn {
@@ -375,6 +392,7 @@
     }
     .filter-btn:hover { color: var(--text); border-color: var(--accent); }
     .filter-btn.active { background: var(--grad); color: #fff; border-color: transparent; }
+
 
     .projects-grid {
       display: grid;
@@ -431,12 +449,15 @@
     .project-links a { transition: color 0.2s; }
     .project-links a:hover { color: var(--accent-2); }
 
+
     @keyframes fadeUp {
       from { opacity: 0; transform: translateY(24px); }
       to { opacity: 1; transform: none; }
     }
 
+
     .more { text-align: center; margin-top: 50px; }
+
 
     /* ============ EXPERIENCE ============ */
     .timeline {
@@ -466,6 +487,7 @@
     .tl-item h3 { font-size: 1.2rem; margin: 6px 0 2px; }
     .tl-item h4 { color: var(--muted); font-weight: 500; font-size: 0.98rem; margin-bottom: 8px; }
     .tl-item p { color: var(--muted); }
+
 
     /* ============ CONTACT ============ */
     .contact-grid {
@@ -520,6 +542,7 @@
     }
     .contact-form .btn { justify-self: start; }
 
+
     /* ============ FOOTER ============ */
     footer {
       border-top: 1px solid var(--border);
@@ -536,6 +559,7 @@
     }
     .footer-inner a:hover { color: var(--accent-2); }
 
+
     /* ============ REVEAL ON SCROLL ============ */
     .reveal {
       opacity: 0;
@@ -543,6 +567,7 @@
       transition: opacity 0.8s ease, transform 0.8s ease;
     }
     .reveal.in { opacity: 1; transform: none; }
+
 
     /* ============ RESPONSIVE ============ */
     @media (max-width: 960px) {
@@ -552,6 +577,7 @@
       .badge-2 { right: -10px; }
       .skills-grid { grid-template-columns: repeat(2, 1fr); }
     }
+
 
     @media (max-width: 760px) {
       section { padding: 84px 0; }
@@ -579,6 +605,7 @@
       .badge-1, .badge-2 { display: none; }
     }
 
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         animation: none !important;
@@ -590,14 +617,18 @@
   </style>
 </head>
 
+
 <body>
 
+
   <div class="progress" id="progress"></div>
+
 
   <!-- ============ NAVIGATION ============ -->
   <header class="nav" id="nav">
     <div class="container nav-inner">
-      <a href="#hero" class="logo">Your<span>.</span>Name</a>
+      <a href="#hero" class="logo">Enab<span>.</span>Solve</a>
+
 
       <ul class="nav-links" id="navLinks">
         <li><a href="#about">About</a></li>
@@ -607,6 +638,7 @@
         <li><a href="#contact">Contact</a></li>
       </ul>
 
+
       <div class="nav-actions">
         <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
         <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
@@ -614,67 +646,74 @@
     </div>
   </header>
 
+
   <main>
+
 
     <!-- ============ HERO ============ -->
     <section id="hero">
       <div class="blob blob-1"></div>
       <div class="blob blob-2"></div>
 
+
       <div class="container hero-grid">
         <div class="hero-content reveal">
           <span class="hero-tag"><span class="dot"></span> Available for freelance & collaboration</span>
-          <h1>Hi, I'm <span class="gradient-text">Enab bring problems we solve by design&fabrication </span></h1>
+          <h1>Hi, I'm <span class="gradient-text">Enab</span></h1>
           <div class="typed" id="typed"></div>
           <p class="lead">
-            I design and build fast, accessible digital products, from PCB desig&fabricate
-            to useful products and automations. Let's make something great.
+            I design and fabricate circuits and printed circuit boards (PCBs), from schematic
+            capture and layout to a working prototype. I turn ideas into reliable hardware.
           </p>
           <div class="hero-actions">
             <a href="#projects" class="btn btn-primary">View My Work →</a>
             <a href="#contact" class="btn btn-ghost">Get in Touch</a>
           </div>
           <div class="socials">
-            <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener">LinkedIn</a>
-            <a href="https://x.com/yourusername" target="_blank" rel="noopener">X / Twitter</a>
-            <a href="mailto:you@example.com">Email</a>
+            <a href="https://github.com/enabElectro" target="_blank" rel="noopener">GitHub</a>
+            <!-- To add LinkedIn: <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a> -->
+            <a href="mailto:your@email.com">Email</a>
           </div>
         </div>
 
+
         <div class="avatar-wrap reveal">
-          <!-- Replace with your photo: <img src="me.jpg" alt="Your Name" class="avatar"> -->
-          <div class="avatar">YN</div>
-          <div class="float-badge badge-1">🚀 10+ projects shipped</div>
-          <div class="float-badge badge-2">⚡ Clean code • Fast UI</div>
+          <img src="profile.jpg" alt="Enab, electronics engineer" class="avatar" style="object-fit:cover; object-position:center 20%;" />
+          <div class="float-badge badge-1">⚡ Circuit & PCB design</div>
+          <div class="float-badge badge-2">🔧 Design to fabrication</div>
         </div>
       </div>
     </section>
+
 
     <!-- ============ ABOUT ============ -->
     <section id="about">
       <div class="container about-grid">
         <div class="reveal">
           <span class="eyebrow">01 — About</span>
-          <h2 class="section-title">Turning ideas into <span class="gradient-text">real products</span></h2>
+          <h2 class="section-title">Turning ideas into <span class="gradient-text">working hardware</span></h2>
           <p>
-            I'm a developer who loves building things that solve real problems. I care about
-            clean code, thoughtful design, and experiences that feel effortless to use.
+            I'm an electronics engineer focused on circuit design and printed circuit boards.
+            I work through the full path: capturing the schematic, laying out the PCB, checking
+            the design in 3D, and preparing it for fabrication.
           </p>
           <p>
-            Right now I'm focused on web development and Python tooling, and I'm always
-            exploring new technologies. Share a project idea and I'd love to hear it.
+            I care about designs that are clear, testable and reliable. Every board starts with
+            a plan and is checked before it is built. I'm always looking for new challenges in
+            digital systems, embedded electronics and power.
           </p>
         </div>
 
+
         <div class="stats reveal">
-          <div class="stat"><h3 class="gradient-text">10+</h3><p>Projects Completed</p></div>
-          <div class="stat"><h3 class="gradient-text">2+</h3><p>Years Experience</p></div>
-          <div class="stat"><h3 class="gradient-text">15+</h3><p>Technologies</p></div>
-          <div class="stat"><h3 class="gradient-text">100%</h3><p>Commitment</p></div>
+          <div class="stat"><h3 class="gradient-text">1+</h3><p>PCB Projects</p></div>
+          <div class="stat"><h3 class="gradient-text">KiCad</h3><p>Design Software</p></div>
+          <div class="stat"><h3 class="gradient-text">3D</h3><p>Board Verification</p></div>
+          <div class="stat"><h3 class="gradient-text">End-to-End</h3><p>Schematic to Fabrication</p></div>
         </div>
       </div>
     </section>
+
 
     <!-- ============ SKILLS ============ -->
     <section id="skills">
@@ -683,95 +722,126 @@
         <h2 class="section-title reveal">Tools of the trade</h2>
         <p class="section-sub reveal">The technologies I use to bring ideas to life.</p>
 
+
         <div class="skills-grid">
           <div class="skill-card reveal">
-            <h3>🎨 Frontend</h3>
+            <h3>🧠 Circuit Design</h3>
             <div class="chips">
-              <span class="chip">HTML5</span>
-              <span class="chip">CSS3</span>
-              <span class="chip">JavaScript</span>
-              <span class="chip">React</span>
-              <span class="chip">Tailwind</span>
-              <span class="chip">Responsive Design</span>
+              <span class="chip">Schematic Capture</span>
+              <span class="chip">Digital Logic</span>
+              <span class="chip">Analog Basics</span>
+              <span class="chip">Power Distribution</span>
+              <span class="chip">BCD Decoding</span>
             </div>
           </div>
 
+
           <div class="skill-card reveal">
-            <h3>⚙️ Backend</h3>
+            <h3>📐 PCB Design</h3>
             <div class="chips">
-              <span class="chip">Python</span>
-              <span class="chip">Node.js</span>
-              <span class="chip">Flask</span>
-              <span class="chip">REST APIs</span>
-              <span class="chip">SQL</span>
-              <span class="chip">Firebase</span>
+              <span class="chip">KiCad</span>
+              <span class="chip">PCB Layout</span>
+              <span class="chip">2-Layer Routing</span>
+              <span class="chip">3D Board Review</span>
+              <span class="chip">Design Rules</span>
             </div>
           </div>
 
+
           <div class="skill-card reveal">
-            <h3>🛠️ Tools & Other</h3>
+            <h3>🔧 Fabrication & Tools</h3>
             <div class="chips">
+              <span class="chip">Soldering</span>
+              <span class="chip">Gerber Export</span>
+              <span class="chip">Multimeter Testing</span>
               <span class="chip">Git & GitHub</span>
-              <span class="chip">VS Code</span>
-              <span class="chip">Figma</span>
-              <span class="chip">Linux</span>
-              <span class="chip">Docker</span>
-              <span class="chip">Automation</span>
             </div>
           </div>
         </div>
       </div>
     </section>
+
 
     <!-- ============ PROJECTS ============ -->
     <section id="projects">
       <div class="container">
         <span class="eyebrow reveal">03 — Projects</span>
         <h2 class="section-title reveal">Selected work</h2>
-        <p class="section-sub reveal">A mix of web apps, tools and experiments. Filter by category below.</p>
+        <p class="section-sub reveal">Circuit and PCB designs, from schematic to fabrication-ready layout.</p>
+
+
+        <!-- FEATURED PROJECT -->
+        <div class="reveal" style="background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:36px; margin-bottom:60px;">
+          <span class="eyebrow">Featured Project</span>
+          <h3 style="font-size:1.8rem; font-weight:800; letter-spacing:-0.02em; margin-bottom:14px;">Two-Digit 7-Segment Counter (00–99)</h3>
+          <p class="muted" style="max-width:760px; margin-bottom:14px;">
+            A two-digit counter that counts from 00 to 99 and shows the result on two seven-segment displays.
+            Two cascaded 74LS160 decade counters handle the counting, and two 4511 BCD-to-seven-segment decoders
+            convert each digit into signals the displays can show. Two pushbuttons provide manual control, a USB-B
+            connector supplies 5 V power, and 10 kΩ pull-up and pull-down resistors keep every input at a stable logic level.
+          </p>
+          <p class="muted" style="max-width:760px; margin-bottom:30px;">
+            I designed the circuit in KiCad: the schematic, a two-layer PCB of about 122 × 88 mm with mounting holes,
+            and a 3D check of the finished board before fabrication. The project covers digital logic, BCD decoding,
+            power distribution and PCB layout.
+          </p>
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px;">
+            <figure>
+              <img src="project-schematic.png" alt="Schematic of the two-digit 7-segment counter" style="width:100%; border-radius:12px; border:1px solid var(--border);" />
+              <figcaption class="muted" style="font-size:0.88rem; margin-top:10px;">Schematic: counters, decoders and display wiring</figcaption>
+            </figure>
+            <figure>
+              <img src="project-pcb.png" alt="PCB layout of the two-digit 7-segment counter" style="width:100%; border-radius:12px; border:1px solid var(--border);" />
+              <figcaption class="muted" style="font-size:0.88rem; margin-top:10px;">PCB layout: two-layer board, about 122 × 88 mm</figcaption>
+            </figure>
+            <figure>
+              <img src="project-3d.png" alt="3D render of the finished PCB" style="width:100%; border-radius:12px; border:1px solid var(--border);" />
+              <figcaption class="muted" style="font-size:0.88rem; margin-top:10px;">3D render: checked before fabrication</figcaption>
+            </figure>
+          </div>
+        </div>
+
 
         <div class="filters reveal" id="filters"></div>
         <div class="projects-grid" id="projectsGrid"></div>
 
+
         <div class="more reveal">
-          <a href="https://github.com/yourusername?tab=repositories" target="_blank" rel="noopener" class="btn btn-ghost">
+          <a href="https://github.com/enabElectro?tab=repositories" target="_blank" rel="noopener" class="btn btn-ghost">
             See all repositories on GitHub →
           </a>
         </div>
       </div>
     </section>
 
+
     <!-- ============ EXPERIENCE ============ -->
     <section id="experience">
       <div class="container">
         <span class="eyebrow reveal">04 — Experience</span>
         <h2 class="section-title reveal">My journey so far</h2>
-        <p class="section-sub reveal">Work, learning and milestones that shaped me.</p>
+        <p class="section-sub reveal">Projects, study and hands-on practice that shaped my engineering work.</p>
+
 
         <div class="timeline">
           <div class="tl-item reveal">
-            <span class="tl-date">2024 — Present</span>
-            <h3>Freelance Developer</h3>
-            <h4>Self-employed</h4>
-            <p>Building websites, web apps and automation tools for clients and open-source projects.</p>
+            <span class="tl-date">Ongoing</span>
+            <h3>Independent Electronics Projects</h3>
+            <h4>Self-directed</h4>
+            <p>Designing circuits and PCBs in KiCad, from schematic capture and layout to 3D board review and fabrication-ready output.</p>
           </div>
 
-          <div class="tl-item reveal">
-            <span class="tl-date">2023 — 2024</span>
-            <h3>Junior Web Developer</h3>
-            <h4>Company Name</h4>
-            <p>Developed responsive interfaces, collaborated with designers, and improved page performance.</p>
-          </div>
 
           <div class="tl-item reveal">
-            <span class="tl-date">2022 — 2023</span>
-            <h3>Computer Science Student</h3>
-            <h4>University / Institute Name</h4>
-            <p>Focused on software engineering, algorithms, and building projects in Python and JavaScript.</p>
+            <span class="tl-date">Education</span>
+            <h3>Electronics ECE Engineering Student</h3>
+            <h4> Kirinyaga University </h4>
+            <p>Hands-on work with PCB design, circuit analysis and power systems training equipment.</p>
           </div>
         </div>
       </div>
     </section>
+
 
     <!-- ============ CONTACT ============ -->
     <section id="contact">
@@ -779,12 +849,14 @@
         <div class="contact-info reveal">
           <span class="eyebrow">05 — Contact</span>
           <h2 class="section-title">Let's build something <span class="gradient-text">together</span></h2>
-          <p>Have a project in mind, a question, or just want to say hi? My inbox is always open.</p>
+          <p>Have a circuit or PCB project in mind, a question, or just want to say i? My inbox is always open.</p>
 
-          <div class="info-item"><span class="info-icon">✉️</span> you@example.com</div>
-          <div class="info-item"><span class="info-icon">📍</span> City, Country</div>
-          <div class="info-item"><span class="info-icon">💻</span> github.com/yourusername</div>
+
+          <div class="info-item"><span class="info-icon">✉️</span> enabnyakieyah@gmail.com </div>
+          <div class="info-item"><span class="info-icon">📍</span> Nairobi Province, Kenya</div>
+          <div class="info-item"><span class="info-icon">💻</span> github.com/enabElectro</div>
         </div>
+
 
         <form class="contact-form reveal" id="contactForm">
           <div class="form-row">
@@ -810,86 +882,43 @@
       </div>
     </section>
 
+
   </main>
+
 
   <!-- ============ FOOTER ============ -->
   <footer>
     <div class="container footer-inner">
-      <p>© <span id="year"></span> Your Name. Built with HTML, CSS & a lot of coffee.</p>
+      <p>© <span id="year"></span> EnabSolve. Designed and built by Enab.</p>
       <a href="#hero">Back to top ↑</a>
     </div>
   </footer>
 
+
   <script>
-    /* ============ PROJECT DATA (edit this!) ============ */
+    /* ============ PROJECT DATA ============ */
     const projects = [
       {
-        title: "E-Commerce Dashboard",
-        desc: "Admin dashboard with live sales charts, inventory tracking and role-based access.",
-        category: "web",
-        tags: ["React", "Node.js", "Chart.js"],
-        icon: "🛒",
+        title: "Two-Digit 7-Segment Counter",
+        desc: "Counts 00 to 99 on two 7-segment displays. Designed in KiCad, from schematic to PCB layout.",
+        category: "hardware",
+        tags: ["KiCad", "Digital Logic", "PCB Design", "74LS160", "4511"],
+        icon: "🔢",
         bg: "linear-gradient(135deg, #7c5cff, #22d3ee)",
-        github: "https://github.com/yourusername/project-one",
-        live: "https://example.com"
-      },
-      {
-        title: "Task Automation Tool",
-        desc: "Python script that organizes files, renames media and sends daily summary reports.",
-        category: "tools",
-        tags: ["Python", "Automation", "CLI"],
-        icon: "⚙️",
-        bg: "linear-gradient(135deg, #f97316, #ec4899)",
-        github: "https://github.com/yourusername/project-two",
-        live: ""
-      },
-      {
-        title: "Portfolio Website",
-        desc: "A responsive, animated personal site with theme switching and zero dependencies.",
-        category: "web",
-        tags: ["HTML", "CSS", "JavaScript"],
-        icon: "🌐",
-        bg: "linear-gradient(135deg, #10b981, #3b82f6)",
-        github: "https://github.com/yourusername/portfolio",
-        live: "https://yourusername.github.io"
-      },
-      {
-        title: "Brand Identity Kit",
-        desc: "Logo, color system and typography guidelines designed for a local startup.",
-        category: "design",
-        tags: ["Figma", "Branding", "UI"],
-        icon: "🎨",
-        bg: "linear-gradient(135deg, #eab308, #ef4444)",
-        github: "https://github.com/yourusername/brand-kit",
-        live: ""
-      },
-      {
-        title: "Weather Insight App",
-        desc: "Forecast app with location search, hourly graphs and offline caching.",
-        category: "web",
-        tags: ["JavaScript", "API", "PWA"],
-        icon: "⛅",
-        bg: "linear-gradient(135deg, #0ea5e9, #6366f1)",
-        github: "https://github.com/yourusername/weather-app",
-        live: "https://example.com"
-      },
-      {
-        title: "Data Cleaner",
-        desc: "Pandas-based pipeline that cleans messy CSV datasets and exports clean reports.",
-        category: "tools",
-        tags: ["Python", "Pandas", "Data"],
-        icon: "📊",
-        bg: "linear-gradient(135deg, #14b8a6, #84cc16)",
-        github: "https://github.com/yourusername/data-cleaner",
+        image: "project-3d.png",
+        github: "https://github.com/enabElectro/EnabSolve",
         live: ""
       }
     ];
 
-    const categoryLabels = { all: "All", web: "Web Apps", tools: "Tools", design: "Design" };
+
+    const categoryLabels = { all: "All", hardware: "Hardware", web: "Web Apps", tools: "Tools", design: "Design" };
+
 
     /* ============ PROJECTS RENDER + FILTER ============ */
     const grid = document.getElementById("projectsGrid");
     const filtersEl = document.getElementById("filters");
+
 
     function renderFilters() {
       const cats = ["all", ...new Set(projects.map(p => p.category))];
@@ -899,11 +928,16 @@
         </button>`).join("");
     }
 
+
     function renderProjects(filter = "all") {
       const list = filter === "all" ? projects : projects.filter(p => p.category === filter);
       grid.innerHTML = list.map((p, i) => `
         <article class="project-card" style="animation-delay:${i * 80}ms">
-          <div class="project-thumb" style="background:${p.bg}"><span>${p.icon}</span></div>
+          <div class="project-thumb" style="background:${p.bg}">
+            ${p.image
+              ? `<img src="${p.image}" alt="${p.title}" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">`
+              : `<span>${p.icon}</span>`}
+          </div>
           <div class="project-body">
             <h3>${p.title}</h3>
             <p>${p.desc}</p>
@@ -916,6 +950,7 @@
         </article>`).join("");
     }
 
+
     filtersEl.addEventListener("click", e => {
       const btn = e.target.closest(".filter-btn");
       if (!btn) return;
@@ -924,18 +959,22 @@
       renderProjects(btn.dataset.filter);
     });
 
+
     renderFilters();
     renderProjects();
 
+
     /* ============ TYPING EFFECT ============ */
-    const roles = ["Web Developer", "Python Enthusiast", "UI Designer", "Problem Solver"];
+    const roles = ["Circuit Designer", "PCB Designer", "Electronics Engineer", "Hardware Builder"];
     const typedEl = document.getElementById("typed");
     let roleIndex = 0, charIndex = 0, deleting = false;
+
 
     function typeLoop() {
       const word = roles[roleIndex];
       if (deleting) charIndex--; else charIndex++;
       typedEl.textContent = word.substring(0, charIndex);
+
 
       let delay = deleting ? 45 : 100;
       if (!deleting && charIndex === word.length) {
@@ -950,6 +989,7 @@
     }
     typeLoop();
 
+
     /* ============ THEME TOGGLE ============ */
     const root = document.documentElement;
     const themeBtn = document.getElementById("themeToggle");
@@ -957,12 +997,14 @@
     if (savedTheme) root.dataset.theme = savedTheme;
     themeBtn.textContent = root.dataset.theme === "dark" ? "☀️" : "🌙";
 
+
     themeBtn.addEventListener("click", () => {
       const next = root.dataset.theme === "dark" ? "light" : "dark";
       root.dataset.theme = next;
       localStorage.setItem("theme", next);
       themeBtn.textContent = next === "dark" ? "☀️" : "🌙";
     });
+
 
     /* ============ MOBILE MENU ============ */
     const menuBtn = document.getElementById("menuToggle");
@@ -972,15 +1014,18 @@
       a.addEventListener("click", () => navLinks.classList.remove("open"))
     );
 
+
     /* ============ NAV SCROLL STATE + PROGRESS BAR ============ */
     const nav = document.getElementById("nav");
     const progress = document.getElementById("progress");
+
 
     window.addEventListener("scroll", () => {
       nav.classList.toggle("scrolled", window.scrollY > 40);
       const max = document.documentElement.scrollHeight - window.innerHeight;
       progress.style.width = (window.scrollY / max) * 100 + "%";
     }, { passive: true });
+
 
     /* ============ ACTIVE NAV LINK ============ */
     const navObserver = new IntersectionObserver(entries => {
@@ -992,7 +1037,9 @@
       });
     }, { rootMargin: "-50% 0px -50% 0px" });
 
+
     document.querySelectorAll("section[id]").forEach(s => navObserver.observe(s));
+
 
     /* ============ REVEAL ON SCROLL ============ */
     const revealObserver = new IntersectionObserver((entries, obs) => {
@@ -1004,7 +1051,9 @@
       });
     }, { threshold: 0.15 });
 
+
     document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
+
 
     /* ============ CONTACT FORM (opens email client) ============ */
     document.getElementById("contactForm").addEventListener("submit", e => {
@@ -1014,8 +1063,9 @@
       const body = encodeURIComponent(
         `From: ${fd.get("name")} (${fd.get("email")})\n\n${fd.get("message")}`
       );
-      window.location.href = `mailto:you@example.com?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:your@email.com?subject=${subject}&body=${body}`;
     });
+
 
     /* ============ FOOTER YEAR ============ */
     document.getElementById("year").textContent = new Date().getFullYear();
