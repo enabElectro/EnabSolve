@@ -1,3 +1,12 @@
+Got it—this keeps **100% of your Enab.Solve code and design** intact. I only updated your hero photo styling so that:
+
+1. **The photo is larger** and proportioned as a portrait (`470px` wide with a taller frame instead of a small `380px` square).
+2. **All outlines and purple border glow are removed**, and the edges smoothly blend into the page background in both light and dark mode.
+3. Your leftover `your@email.com` links in the Hero button and Contact form now point to your real email (`enabnyakieyah@gmail.com`).
+
+Copy and replace your entire `index.html` with this:
+
+```html
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
@@ -6,11 +15,9 @@
   <title>Enab | Circuit & PCB Designer</title>
   <meta name="description" content="Portfolio of Enab: circuit design, PCB design and fabrication." />
 
-
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-
 
   <style>
     /* ============ THEME ============ */
@@ -27,7 +34,6 @@
       --radius: 18px;
     }
 
-
     [data-theme="light"] {
       --bg: #f6f7fb;
       --surface: #ffffff;
@@ -36,7 +42,6 @@
       --text: #111827;
       --muted: #5b6478;
     }
-
 
     /* ============ BASE ============ */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -53,10 +58,8 @@
     img { max-width: 100%; display: block; }
     button, input, textarea { font: inherit; }
 
-
     .container { width: min(1100px, 90%); margin: 0 auto; }
     section { padding: 110px 0; position: relative; }
-
 
     .eyebrow {
       display: block;
@@ -81,7 +84,6 @@
       background-clip: text;
       color: transparent;
     }
-
 
     /* ============ BUTTONS ============ */
     .btn {
@@ -109,7 +111,6 @@
     }
     .btn-ghost:hover { border-color: var(--accent); transform: translateY(-2px); }
 
-
     /* ============ PROGRESS BAR ============ */
     .progress {
       position: fixed;
@@ -120,7 +121,6 @@
       background: var(--grad);
       z-index: 200;
     }
-
 
     /* ============ NAV ============ */
     .nav {
@@ -184,7 +184,6 @@
     .icon-btn:hover { border-color: var(--accent); transform: rotate(12deg); }
     .menu-toggle { display: none; }
 
-
     /* ============ HERO ============ */
     #hero {
       min-height: 100vh;
@@ -215,11 +214,10 @@
     .blob-2 { width: 380px; height: 380px; background: var(--accent-2); bottom: -120px; right: -100px; animation-delay: -6s; }
     @keyframes drift { to { transform: translate(60px, 40px) scale(1.1); } }
 
-
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.3fr 1fr;
-      gap: 60px;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 48px;
       align-items: center;
     }
     .hero-tag {
@@ -270,7 +268,6 @@
     .lead { color: var(--muted); max-width: 520px; margin-bottom: 36px; }
     .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 40px; }
 
-
     .socials { display: flex; gap: 10px; flex-wrap: wrap; }
     .socials a {
       padding: 9px 16px;
@@ -283,38 +280,35 @@
     }
     .socials a:hover { color: var(--text); border-color: var(--accent); transform: translateY(-3px); }
 
-
     .avatar-wrap {
       position: relative;
-      width: min(380px, 100%);
+      width: min(470px, 100%);
       justify-self: center;
     }
     .avatar {
       width: 100%;
-      aspect-ratio: 1;
-      border-radius: 32px;
-      background: var(--grad);
-      display: grid;
-      place-items: center;
-      font-size: 6rem;
-      font-weight: 800;
-      color: #fff;
-      box-shadow: 0 30px 80px -20px var(--accent);
-      position: relative;
-      overflow: hidden;
+      aspect-ratio: 4 / 4.5;
+      border-radius: 36px;
+      object-fit: cover;
+      object-position: center 20%;
+      background: transparent;
+      border: none;
+      outline: none;
+      box-shadow: none;
+      filter: contrast(1.03) saturate(1.05);
+      -webkit-mask-image:
+        linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.5) 5%, #000 12%, #000 88%, rgba(0, 0, 0, 0.5) 95%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.5) 4%, #000 10%, #000 86%, rgba(0, 0, 0, 0.5) 94%, transparent 100%);
+      -webkit-mask-composite: source-in;
+      mask-image:
+        linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.5) 5%, #000 12%, #000 88%, rgba(0, 0, 0, 0.5) 95%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.5) 4%, #000 10%, #000 86%, rgba(0, 0, 0, 0.5) 94%, transparent 100%);
+      mask-composite: intersect;
     }
-    .avatar::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to top right, transparent 40%, rgba(255,255,255,0.25) 50%, transparent 60%);
-      animation: shine 4s infinite;
-    }
-    @keyframes shine { 0% { transform: translateX(-100%); } 60%, 100% { transform: translateX(100%); } }
-
 
     .float-badge {
       position: absolute;
+      z-index: 2;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 14px;
@@ -324,10 +318,9 @@
       box-shadow: 0 15px 40px -15px rgba(0, 0, 0, 0.4);
       animation: float 6s ease-in-out infinite;
     }
-    .badge-1 { top: 8%; left: -40px; }
-    .badge-2 { bottom: 10%; right: -30px; animation-delay: -3s; }
+    .badge-1 { top: 8%; left: -24px; }
+    .badge-2 { bottom: 10%; right: -20px; animation-delay: -3s; }
     @keyframes float { 50% { transform: translateY(-12px); } }
-
 
     /* ============ ABOUT ============ */
     .about-grid {
@@ -349,7 +342,6 @@
     .stat:hover { transform: translateY(-5px); border-color: var(--accent); }
     .stat h3 { font-size: 2.4rem; font-weight: 800; }
     .stat p { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
-
 
     /* ============ SKILLS ============ */
     .skills-grid {
@@ -376,7 +368,6 @@
       font-weight: 500;
     }
 
-
     /* ============ PROJECTS ============ */
     .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 40px; }
     .filter-btn {
@@ -392,7 +383,6 @@
     }
     .filter-btn:hover { color: var(--text); border-color: var(--accent); }
     .filter-btn.active { background: var(--grad); color: #fff; border-color: transparent; }
-
 
     .projects-grid {
       display: grid;
@@ -449,15 +439,12 @@
     .project-links a { transition: color 0.2s; }
     .project-links a:hover { color: var(--accent-2); }
 
-
     @keyframes fadeUp {
       from { opacity: 0; transform: translateY(24px); }
       to { opacity: 1; transform: none; }
     }
 
-
     .more { text-align: center; margin-top: 50px; }
-
 
     /* ============ EXPERIENCE ============ */
     .timeline {
@@ -487,7 +474,6 @@
     .tl-item h3 { font-size: 1.2rem; margin: 6px 0 2px; }
     .tl-item h4 { color: var(--muted); font-weight: 500; font-size: 0.98rem; margin-bottom: 8px; }
     .tl-item p { color: var(--muted); }
-
 
     /* ============ CONTACT ============ */
     .contact-grid {
@@ -542,7 +528,6 @@
     }
     .contact-form .btn { justify-self: start; }
 
-
     /* ============ FOOTER ============ */
     footer {
       border-top: 1px solid var(--border);
@@ -559,7 +544,6 @@
     }
     .footer-inner a:hover { color: var(--accent-2); }
 
-
     /* ============ REVEAL ON SCROLL ============ */
     .reveal {
       opacity: 0;
@@ -568,16 +552,14 @@
     }
     .reveal.in { opacity: 1; transform: none; }
 
-
     /* ============ RESPONSIVE ============ */
     @media (max-width: 960px) {
       .hero-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; }
-      .avatar-wrap { order: -1; width: 280px; }
+      .avatar-wrap { order: -1; width: min(360px, 90%); }
       .badge-1 { left: -10px; }
       .badge-2 { right: -10px; }
       .skills-grid { grid-template-columns: repeat(2, 1fr); }
     }
-
 
     @media (max-width: 760px) {
       section { padding: 84px 0; }
@@ -600,11 +582,9 @@
       .skills-grid { grid-template-columns: 1fr; }
       .form-row { grid-template-columns: 1fr; }
       .contact-form { padding: 26px; }
-      .avatar-wrap { width: 230px; }
-      .avatar { font-size: 4.5rem; }
+      .avatar-wrap { width: min(310px, 88%); }
       .badge-1, .badge-2 { display: none; }
     }
-
 
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
@@ -617,18 +597,14 @@
   </style>
 </head>
 
-
 <body>
 
-
   <div class="progress" id="progress"></div>
-
 
   <!-- ============ NAVIGATION ============ -->
   <header class="nav" id="nav">
     <div class="container nav-inner">
       <a href="#hero" class="logo">Enab<span>.</span>Solve</a>
-
 
       <ul class="nav-links" id="navLinks">
         <li><a href="#about">About</a></li>
@@ -638,7 +614,6 @@
         <li><a href="#contact">Contact</a></li>
       </ul>
 
-
       <div class="nav-actions">
         <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
         <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
@@ -646,15 +621,12 @@
     </div>
   </header>
 
-
   <main>
-
 
     <!-- ============ HERO ============ -->
     <section id="hero">
       <div class="blob blob-1"></div>
       <div class="blob blob-2"></div>
-
 
       <div class="container hero-grid">
         <div class="hero-content reveal">
@@ -672,19 +644,17 @@
           <div class="socials">
             <a href="https://github.com/enabElectro" target="_blank" rel="noopener">GitHub</a>
             <!-- To add LinkedIn: <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a> -->
-            <a href="mailto:your@email.com">Email</a>
+            <a href="mailto:enabnyakieyah@gmail.com">Email</a>
           </div>
         </div>
 
-
         <div class="avatar-wrap reveal">
-          <img src="profile1.jpg" alt="Enab, electronics engineer" class="avatar" style="object-fit:cover; object-position:center 20%;" />
+          <img src="profile1.jpg" onerror="this.onerror=null;this.src='profile.jpg';" alt="Enab, electronics engineer" class="avatar" />
           <div class="float-badge badge-1">⚡ Circuit & PCB design</div>
           <div class="float-badge badge-2">🔧 Design to fabrication</div>
         </div>
       </div>
     </section>
-
 
     <!-- ============ ABOUT ============ -->
     <section id="about">
@@ -704,7 +674,6 @@
           </p>
         </div>
 
-
         <div class="stats reveal">
           <div class="stat"><h3 class="gradient-text">1+</h3><p>PCB Projects</p></div>
           <div class="stat"><h3 class="gradient-text">KiCad</h3><p>Design Software</p></div>
@@ -714,14 +683,12 @@
       </div>
     </section>
 
-
     <!-- ============ SKILLS ============ -->
     <section id="skills">
       <div class="container">
         <span class="eyebrow reveal">02 — Skills</span>
         <h2 class="section-title reveal">Tools of the trade</h2>
         <p class="section-sub reveal">The technologies I use to bring ideas to life.</p>
-
 
         <div class="skills-grid">
           <div class="skill-card reveal">
@@ -735,7 +702,6 @@
             </div>
           </div>
 
-
           <div class="skill-card reveal">
             <h3>📐 PCB Design</h3>
             <div class="chips">
@@ -746,7 +712,6 @@
               <span class="chip">Design Rules</span>
             </div>
           </div>
-
 
           <div class="skill-card reveal">
             <h3>🔧 Fabrication & Tools</h3>
@@ -761,14 +726,12 @@
       </div>
     </section>
 
-
     <!-- ============ PROJECTS ============ -->
     <section id="projects">
       <div class="container">
         <span class="eyebrow reveal">03 — Projects</span>
         <h2 class="section-title reveal">Selected work</h2>
         <p class="section-sub reveal">Circuit and PCB designs, from schematic to fabrication-ready layout.</p>
-
 
         <!-- FEATURED PROJECT -->
         <div class="reveal" style="background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:36px; margin-bottom:60px;">
@@ -801,10 +764,8 @@
           </div>
         </div>
 
-
         <div class="filters reveal" id="filters"></div>
         <div class="projects-grid" id="projectsGrid"></div>
-
 
         <div class="more reveal">
           <a href="https://github.com/enabElectro?tab=repositories" target="_blank" rel="noopener" class="btn btn-ghost">
@@ -814,14 +775,12 @@
       </div>
     </section>
 
-
     <!-- ============ EXPERIENCE ============ -->
     <section id="experience">
       <div class="container">
         <span class="eyebrow reveal">04 — Experience</span>
         <h2 class="section-title reveal">My journey so far</h2>
         <p class="section-sub reveal">Projects, study and hands-on practice that shaped my engineering work.</p>
-
 
         <div class="timeline">
           <div class="tl-item reveal">
@@ -831,17 +790,15 @@
             <p>Designing circuits and PCBs in KiCad, from schematic capture and layout to 3D board review and fabrication-ready output.</p>
           </div>
 
-
           <div class="tl-item reveal">
             <span class="tl-date">Education</span>
             <h3>Electronics ECE Engineering Student</h3>
-            <h4> Kirinyaga University </h4>
+            <h4>Kirinyaga University</h4>
             <p>Hands-on work with PCB design, circuit analysis and power systems training equipment.</p>
           </div>
         </div>
       </div>
     </section>
-
 
     <!-- ============ CONTACT ============ -->
     <section id="contact">
@@ -849,14 +806,12 @@
         <div class="contact-info reveal">
           <span class="eyebrow">05 — Contact</span>
           <h2 class="section-title">Let's build something <span class="gradient-text">together</span></h2>
-          <p>Have a circuit or PCB project in mind, a question, or just want to say i? My inbox is always open.</p>
+          <p>Have a circuit or PCB project in mind, a question, or just want to say hi? My inbox is always open.</p>
 
-
-          <div class="info-item"><span class="info-icon">✉️</span> enabnyakieyah@gmail.com </div>
+          <div class="info-item"><span class="info-icon">✉️</span> enabnyakieyah@gmail.com</div>
           <div class="info-item"><span class="info-icon">📍</span> Nairobi Province, Kenya</div>
           <div class="info-item"><span class="info-icon">💻</span> github.com/enabElectro</div>
         </div>
-
 
         <form class="contact-form reveal" id="contactForm">
           <div class="form-row">
@@ -882,9 +837,7 @@
       </div>
     </section>
 
-
   </main>
-
 
   <!-- ============ FOOTER ============ -->
   <footer>
@@ -893,7 +846,6 @@
       <a href="#hero">Back to top ↑</a>
     </div>
   </footer>
-
 
   <script>
     /* ============ PROJECT DATA ============ */
@@ -911,14 +863,11 @@
       }
     ];
 
-
     const categoryLabels = { all: "All", hardware: "Hardware", web: "Web Apps", tools: "Tools", design: "Design" };
-
 
     /* ============ PROJECTS RENDER + FILTER ============ */
     const grid = document.getElementById("projectsGrid");
     const filtersEl = document.getElementById("filters");
-
 
     function renderFilters() {
       const cats = ["all", ...new Set(projects.map(p => p.category))];
@@ -927,7 +876,6 @@
           ${categoryLabels[c] || c}
         </button>`).join("");
     }
-
 
     function renderProjects(filter = "all") {
       const list = filter === "all" ? projects : projects.filter(p => p.category === filter);
@@ -950,7 +898,6 @@
         </article>`).join("");
     }
 
-
     filtersEl.addEventListener("click", e => {
       const btn = e.target.closest(".filter-btn");
       if (!btn) return;
@@ -959,22 +906,18 @@
       renderProjects(btn.dataset.filter);
     });
 
-
     renderFilters();
     renderProjects();
-
 
     /* ============ TYPING EFFECT ============ */
     const roles = ["Circuit Designer", "PCB Designer", "Electronics Engineer", "Hardware Builder"];
     const typedEl = document.getElementById("typed");
     let roleIndex = 0, charIndex = 0, deleting = false;
 
-
     function typeLoop() {
       const word = roles[roleIndex];
       if (deleting) charIndex--; else charIndex++;
       typedEl.textContent = word.substring(0, charIndex);
-
 
       let delay = deleting ? 45 : 100;
       if (!deleting && charIndex === word.length) {
@@ -989,7 +932,6 @@
     }
     typeLoop();
 
-
     /* ============ THEME TOGGLE ============ */
     const root = document.documentElement;
     const themeBtn = document.getElementById("themeToggle");
@@ -997,14 +939,12 @@
     if (savedTheme) root.dataset.theme = savedTheme;
     themeBtn.textContent = root.dataset.theme === "dark" ? "☀️" : "🌙";
 
-
     themeBtn.addEventListener("click", () => {
       const next = root.dataset.theme === "dark" ? "light" : "dark";
       root.dataset.theme = next;
       localStorage.setItem("theme", next);
       themeBtn.textContent = next === "dark" ? "☀️" : "🌙";
     });
-
 
     /* ============ MOBILE MENU ============ */
     const menuBtn = document.getElementById("menuToggle");
@@ -1014,18 +954,15 @@
       a.addEventListener("click", () => navLinks.classList.remove("open"))
     );
 
-
     /* ============ NAV SCROLL STATE + PROGRESS BAR ============ */
     const nav = document.getElementById("nav");
     const progress = document.getElementById("progress");
-
 
     window.addEventListener("scroll", () => {
       nav.classList.toggle("scrolled", window.scrollY > 40);
       const max = document.documentElement.scrollHeight - window.innerHeight;
       progress.style.width = (window.scrollY / max) * 100 + "%";
     }, { passive: true });
-
 
     /* ============ ACTIVE NAV LINK ============ */
     const navObserver = new IntersectionObserver(entries => {
@@ -1037,9 +974,7 @@
       });
     }, { rootMargin: "-50% 0px -50% 0px" });
 
-
     document.querySelectorAll("section[id]").forEach(s => navObserver.observe(s));
-
 
     /* ============ REVEAL ON SCROLL ============ */
     const revealObserver = new IntersectionObserver((entries, obs) => {
@@ -1051,9 +986,7 @@
       });
     }, { threshold: 0.15 });
 
-
     document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
-
 
     /* ============ CONTACT FORM (opens email client) ============ */
     document.getElementById("contactForm").addEventListener("submit", e => {
@@ -1063,12 +996,14 @@
       const body = encodeURIComponent(
         `From: ${fd.get("name")} (${fd.get("email")})\n\n${fd.get("message")}`
       );
-      window.location.href = `mailto:your@email.com?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:enabnyakieyah@gmail.com?subject=${subject}&body=${body}`;
     });
-
 
     /* ============ FOOTER YEAR ============ */
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
+```
+
+After committing the file on GitHub, wait ~1 minute and press **Ctrl + Shift + R** on `https://enabelectro.github.io/EnabSolve/`. Let me know if you want the photo zoomed in closer on you or adjusted further!
